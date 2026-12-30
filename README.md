@@ -37,6 +37,9 @@ Le script :
 - scinde les lignes portant à la fois un débit et un crédit ;
 - vérifie l'équilibre global débit/crédit et échoue si le fichier est déséquilibré.
 
+Attention : Le fichier exporté par Copromatic est en xls, faite un enregistrement en xlsx avant.
+Il faut que je vois pour changer la bibliothèque afin de permettre une lecture native pour ceux qui n'ont pas Windows.
+
 ### 2. Auditer un FEC
 
 ```bash
